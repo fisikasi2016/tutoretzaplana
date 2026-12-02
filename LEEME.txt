@@ -1,0 +1,2 @@
+Tutoretza jarraipena v2
+Publica todos los archivos juntos en HTTPS para instalar la PWA. El botón PDF abre la impresión del navegador. Los datos se guardan localmente; exporta una copia de seguridad antes de cambiar de dispositivo.
